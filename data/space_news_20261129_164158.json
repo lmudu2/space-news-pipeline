@@ -1,0 +1,86 @@
+[
+    {
+        "id": 40999,
+        "title": "APOD: 2026 November 29 \u2013 Barnard 68: Dark Molecular Cloud",
+        "authors": [
+            {
+                "name": "NASA",
+                "socials": null
+            }
+        ],
+        "url": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/",
+        "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/barnard68v2_vlt_4000.jpg",
+        "news_site": "NASA",
+        "summary": "APOD Science APOD APOD: 2026 November 29 \u2013\u2026 Today\u2019s APOD Archive Submissions Index Search Calendar RSS Education About Discuss \u00a0 APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Barnard 68: Dark [\u2026]",
+        "published_at": "2026-11-29T05:05:00Z",
+        "updated_at": "2026-11-29T05:50:13.016745Z",
+        "featured": false,
+        "launches": [],
+        "events": [],
+        "sentiment_score": 0.07708333333333332,
+        "sentiment_label": "Neutral"
+    },
+    {
+        "id": 40998,
+        "title": "Falcon 9 set to launch Cygnus XL to ISS on CRS NG-25 mission",
+        "authors": [
+            {
+                "name": "Eleanor Day",
+                "socials": null
+            }
+        ],
+        "url": "https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch/",
+        "image_url": "https://www.nasaspaceflight.com/wp-content/uploads/2026/11/49434950-EE62-4A33-9000-F8EB7398F185.jpeg",
+        "news_site": "NASASpaceflight",
+        "summary": "On Nov. 29, a SpaceX Falcon 9 rocket will loft Northrop Grumman\u2019s Cygnus XL cargo\u2026\nThe post Falcon 9 set to launch Cygnus XL to ISS on CRS NG-25 mission appeared first on NASASpaceFlight.com.",
+        "published_at": "2026-11-28T21:44:33Z",
+        "updated_at": "2026-11-28T21:50:20.029829Z",
+        "featured": false,
+        "launches": [],
+        "events": [],
+        "sentiment_score": 0.25,
+        "sentiment_label": "Positive"
+    },
+    {
+        "id": 40996,
+        "title": "Live coverage: NASA, SpaceX to launch Northrop Grumman Cygnus spacecraft to the International Space Station",
+        "authors": [
+            {
+                "name": "Will Robinson-Smith",
+                "socials": null
+            }
+        ],
+        "url": "https://spaceflightnow.com/2026/11/28/live-coverage-nasa-spacex-to-launch-northrop-grumman-cygnus-spacecraft-to-the-international-space-station/",
+        "image_url": "https://spaceflightnow.com/wp-content/uploads/2026/11/20261127_Cygnus_NG-25.jpeg",
+        "news_site": "Spaceflight Now",
+        "summary": "The NG-25 mission is the 25th flight of a Cygnus spacecraft to the space station as part of NASA\u2019s Commercial Resupply Services contract. Liftoff from pad 40 at Cape Canaveral Space Force Station is scheduled for Sunday, Nov. 29, at 10:47 a.m. EST (1547 UTC). ",
+        "published_at": "2026-11-28T19:17:04Z",
+        "updated_at": "2026-11-28T19:20:31.342676Z",
+        "featured": false,
+        "launches": [],
+        "events": [],
+        "sentiment_score": 0.04545454545454545,
+        "sentiment_label": "Neutral"
+    },
+    {
+        "id": 40997,
+        "title": "Rocket Lab Electron launch marks new record for small-lift rocket",
+        "authors": [
+            {
+                "name": "Will Robinson-Smith",
+                "socials": null
+            }
+        ],
+        "url": "https://spaceflightnow.com/2026/11/28/rocket-lab-electron-launch-marks-new-record-for-small-lift-rocket/",
+        "image_url": "https://spaceflightnow.com/wp-content/uploads/2026/11/20261127-Night-Owls-Never-Sleep.jpg",
+        "news_site": "Spaceflight Now",
+        "summary": "The \u2018Night Owls Never Sleep\u2019 mission launched a synthetic aperture radar satellite for Japanese Earth-imaging company, Synspective. Liftoff occurred at 1:15 p.m. NZDT / 0015 UTC on Nov. 27 (7:15 p.m. EST on Nov. 26). ",
+        "published_at": "2026-11-28T10:11:47Z",
+        "updated_at": "2026-11-28T19:20:31.363836Z",
+        "featured": false,
+        "launches": [],
+        "events": [],
+        "sentiment_score": 0.06818181818181818,
+        "sentiment_label": "Neutral"
+    }
+]
