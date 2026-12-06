@@ -1,0 +1,65 @@
+[
+    {
+        "id": 41064,
+        "title": "Launch of DLR\u2019s Reusable Rocket Stage Demonstrator Slips to May 2027",
+        "authors": [
+            {
+                "name": "European Spaceflight",
+                "socials": null
+            }
+        ],
+        "url": "https://europeanspaceflight.com/launch-of-dlrs-reusable-rocket-stage-demonstrator-slips-to-may-2027/",
+        "image_url": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Launch-of-DLRs-Reusable-Rocket-Stage-Demonstrator-Slips-to-May-2027.webp",
+        "news_site": "European Spaceflight",
+        "summary": "As the German aerospace agency DLR conducts a final round of testing of its Reusability Flight Experiment (ReFEx), it has announced that it is targeting May 2027 for the demonstrator\u2019s launch. The flight had previously been expected to take place before the end of 2026. In a 3 December update, DLR revealed that ReFEx is [\u2026]\nThe post Launch of DLR\u2019s Reusable Rocket Stage Demonstrator Slips to May 2027 appeared first on European Spaceflight.",
+        "published_at": "2026-12-06T06:00:31Z",
+        "updated_at": "2026-12-06T06:10:22.210069Z",
+        "featured": false,
+        "launches": [],
+        "events": [],
+        "sentiment_score": -0.030952380952380953,
+        "sentiment_label": "Neutral"
+    },
+    {
+        "id": 41063,
+        "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
+        "authors": [
+            {
+                "name": "NASA",
+                "socials": null
+            }
+        ],
+        "url": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
+        "image_url": "https://blogs.nasa.gov/spacestation/wp-content/uploads/sites/240/2023/01/nasa-logo-web-rgb.png",
+        "news_site": "NASA",
+        "summary": "APOD Science APOD APOD: 2026 December 6: Parker:\u2026 Today\u2019s APOD Archive Submissions Index Search Calendar RSS Education About Discuss \u00a0 APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. To view this [\u2026]",
+        "published_at": "2026-12-06T05:05:00Z",
+        "updated_at": "2026-12-06T05:50:10.874165Z",
+        "featured": false,
+        "launches": [],
+        "events": [],
+        "sentiment_score": 0.19999999999999998,
+        "sentiment_label": "Positive"
+    },
+    {
+        "id": 41062,
+        "title": "Live coverage: SpaceX to launch intelligence-gathering satellites for the NRO",
+        "authors": [
+            {
+                "name": "Will Robinson-Smith",
+                "socials": null
+            }
+        ],
+        "url": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/",
+        "image_url": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261205_NROL_132_Vertical_pad.jpg",
+        "news_site": "Spaceflight Now",
+        "summary": "This will be the fifth mission of 2026 supporting the NRO\u2019s low Earth orbit constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 1 p.m. PST (4 p.m. EST / 2100 UTC). ",
+        "published_at": "2026-12-05T18:44:12Z",
+        "updated_at": "2026-12-05T18:50:30.294272Z",
+        "featured": false,
+        "launches": [],
+        "events": [],
+        "sentiment_score": -0.10340909090909092,
+        "sentiment_label": "Negative"
+    }
+]
