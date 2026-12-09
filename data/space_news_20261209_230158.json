@@ -1,0 +1,212 @@
+[
+    {
+        "id": 41132,
+        "title": "NASA Awards Moon Base Transportation Engineering Support Contract",
+        "authors": [
+            {
+                "name": "NASA",
+                "socials": null
+            }
+        ],
+        "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/",
+        "image_url": "https://www.nasa.gov/wp-content/uploads/2022/02/nasa_meatball_large.jpg",
+        "news_site": "NASA",
+        "summary": "NASA has selected a.i. solutions Inc. to provide engineering and mission operations support to the Moon Base Transportation Office at the agency\u2019s Kennedy Space Center in Florida. The office works with commercial providers to deliver the equipment and supplies needed to build and sustain the Moon Base. The Moon Base Transportation Engineering Support (TENS) award [\u2026]",
+        "published_at": "2026-12-09T21:58:09Z",
+        "updated_at": "2026-12-09T22:00:19.235174Z",
+        "featured": false,
+        "launches": [],
+        "events": [],
+        "sentiment_score": -0.5499999999999999,
+        "sentiment_label": "Negative"
+    },
+    {
+        "id": 41131,
+        "title": "NASA Upgrades Weather Models for Weeks, Months Ahead",
+        "authors": [
+            {
+                "name": "NASA",
+                "socials": null
+            }
+        ],
+        "url": "https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead/",
+        "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/esnt/Beyond%20the%20Weather%20Forecast_16x9%20(1).jpg",
+        "news_site": "NASA",
+        "summary": "NASA\u2019s newly upgraded modeling system uses satellite observations and a cutting-edge atmosphere-ocean model to help bridge a gap in our weather knowledge.",
+        "published_at": "2026-12-09T20:41:16Z",
+        "updated_at": "2026-12-09T21:40:11.623050Z",
+        "featured": false,
+        "launches": [],
+        "events": [],
+        "sentiment_score": 0.13636363636363635,
+        "sentiment_label": "Positive"
+    },
+    {
+        "id": 41129,
+        "title": "The catastrophic New Glenn failure appears to have transformed Blue Origin",
+        "authors": [
+            {
+                "name": "Eric Berger",
+                "socials": null
+            }
+        ],
+        "url": "https://arstechnica.com/space/2026/12/the-catastrophic-new-glenn-failure-appears-to-have-transformed-blue-origin/",
+        "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/0c66dd11-7311-4fe6-a5cb-e8162e45c945.jpeg",
+        "news_site": "Arstechnica",
+        "summary": "Has the sleeping giant of the US space industry finally awoken?",
+        "published_at": "2026-12-09T19:50:20Z",
+        "updated_at": "2026-12-09T20:00:10.940420Z",
+        "featured": false,
+        "launches": [],
+        "events": [],
+        "sentiment_score": -0.03606060606060607,
+        "sentiment_label": "Neutral"
+    },
+    {
+        "id": 41128,
+        "title": "NASA Invites Media to Artemis III Short Stack Tanking Test",
+        "authors": [
+            {
+                "name": "NASA",
+                "socials": null
+            }
+        ],
+        "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/",
+        "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/shortstack.jpg",
+        "news_site": "NASA",
+        "summary": "Media accreditation is open for activities surrounding NASA\u2019s Artemis III short stack tanking test at the agency\u2019s Kennedy Space Center in Florida. This is the second SLS (Space Launch System) rocket NASA will send to the launch pad this year, following its successful Artemis II mission in April. The short stack consists of the core [\u2026]",
+        "published_at": "2026-12-09T19:47:42Z",
+        "updated_at": "2026-12-09T19:50:09.187642Z",
+        "featured": false,
+        "launches": [],
+        "events": [],
+        "sentiment_score": 0.08125,
+        "sentiment_label": "Neutral"
+    },
+    {
+        "id": 41130,
+        "title": "NASA\u2019s Chandra Confirms Record-Breaking Black Hole Pair",
+        "authors": [
+            {
+                "name": "NASA",
+                "socials": null
+            }
+        ],
+        "url": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/",
+        "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/chandra/2026/doubleagn.jpg",
+        "news_site": "NASA",
+        "summary": "Astronomers found direct evidence for the tightest orbiting pair of supermassive black holes in the young universe using NASA\u2019s Chandra X-ray Observatory, according to new research published Wednesday. These cosmic giants appear to be only 570 light-years apart, which is the smallest separation of any confirmed black hole pair at its distance, when the universe [\u2026]",
+        "published_at": "2026-12-09T19:46:11Z",
+        "updated_at": "2026-12-09T20:40:10.554098Z",
+        "featured": false,
+        "launches": [],
+        "events": [],
+        "sentiment_score": 0.029545454545454552,
+        "sentiment_label": "Neutral"
+    },
+    {
+        "id": 41126,
+        "title": "Texas A&M University Opens Space Institute Near NASA Johnson",
+        "authors": [
+            {
+                "name": "NASA",
+                "socials": null
+            }
+        ],
+        "url": "https://www.nasa.gov/centers-and-facilities/johnson/texas-am-university-opens-space-institute-near-nasa-johnson/",
+        "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427289.jpg",
+        "news_site": "NASA",
+        "summary": "The future of space exploration is taking shape in Houston.\u00a0\u00a0 The Texas A&M University Space Institute opened on Nov. 20 at Exploration Park near NASA\u2019s Johnson Space Center, bringing together academia, government, and industry partners to advance human spaceflight.\u00a0 The institute is the first building at Exploration Park, a 240-acre development outside Johnson\u2019s gates designed [\u2026]",
+        "published_at": "2026-12-09T19:26:45Z",
+        "updated_at": "2026-12-09T19:30:20.091591Z",
+        "featured": false,
+        "launches": [],
+        "events": [],
+        "sentiment_score": 0.049999999999999996,
+        "sentiment_label": "Neutral"
+    },
+    {
+        "id": 41127,
+        "title": "Senate Releases CR, NDAA, as Deadline Looms",
+        "authors": [
+            {
+                "name": "Marcia Smith",
+                "socials": null
+            }
+        ],
+        "url": "https://spacepolicyonline.com/news/senate-releases-cr-ndaa-as-deadline-looms/",
+        "image_url": "https://pbs.twimg.com/profile_images/548027983/Website_logo_400x400.jpg",
+        "news_site": "SpacePolicyOnline.com",
+        "summary": "Last night the Senate Appropriations Committee released its version of a Continuing Resolution (CR) to keep the government operating after the current CR expires on Friday. Later in the evening, [\u2026]",
+        "published_at": "2026-12-09T19:24:12Z",
+        "updated_at": "2026-12-09T19:30:36.498173Z",
+        "featured": false,
+        "launches": [],
+        "events": [],
+        "sentiment_score": 0.0,
+        "sentiment_label": "Neutral"
+    },
+    {
+        "id": 41125,
+        "title": "A Colorful View from the International Space Station",
+        "authors": [
+            {
+                "name": "NASA",
+                "socials": null
+            }
+        ],
+        "url": "https://www.nasa.gov/image-article/a-colorful-view-from-the-international-space-station/",
+        "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0292191orig.jpg",
+        "news_site": "NASA",
+        "summary": "The colorful lights of fishing boats and cities across Southeast Asia illuminate this Nov. 28, 2026, long exposure photograph from the International Space Station as it orbited above Earth. Earth observations from the space station let us see how our planet changes over time. In combination with NASA-developed technologies, these observations provide the foundation needed [\u2026]",
+        "published_at": "2026-12-09T18:50:48Z",
+        "updated_at": "2026-12-09T19:00:14.047537Z",
+        "featured": false,
+        "launches": [],
+        "events": [],
+        "sentiment_score": 0.09166666666666666,
+        "sentiment_label": "Neutral"
+    },
+    {
+        "id": 41123,
+        "title": "NASA Missions Benefit US Economy with Jobs, New Technologies",
+        "authors": [
+            {
+                "name": "NASA",
+                "socials": null
+            }
+        ],
+        "url": "https://www.nasa.gov/news-release/nasa-missions-benefit-us-economy-with-jobs-new-technologies/",
+        "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/nasa-fy25-eir-brochure-cb3-cover-12-9-26.jpg",
+        "news_site": "NASA",
+        "summary": "NASA\u2019s activities generated more than $73.7 billion in total economic output and supported an estimated 271,315 jobs across the United States during fiscal year 2025 (FY25), according to a new report released Wednesday. The agency\u2019s fourth economic impact report also shows that, with an investment of less than one-half of 1% of the federal budget, [\u2026]",
+        "published_at": "2026-12-09T18:14:54Z",
+        "updated_at": "2026-12-09T18:30:14.214199Z",
+        "featured": false,
+        "launches": [],
+        "events": [],
+        "sentiment_score": 0.12575757575757576,
+        "sentiment_label": "Positive"
+    },
+    {
+        "id": 41122,
+        "title": "Finding the gaps in space situational awareness",
+        "authors": [
+            {
+                "name": "SpaceNews Editor",
+                "socials": null
+            }
+        ],
+        "url": "https://spacenews.com/finding-the-gaps-in-space-situational-awareness/",
+        "image_url": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/space-minds-spacepower-2000-1500-friedling-scaled.jpg?fit=1024%2C768&ssl=1",
+        "news_site": "SpaceNews",
+        "summary": "\nIn this episode, SpaceNews\u2019 Mike Gruss sits down with Michel Friedling, the CEO of Look Up Space. Friedling explains the demand for space surveillance data, the difference between threats and [\u2026]\nThe post Finding the gaps in space situational awareness appeared first on SpaceNews.",
+        "published_at": "2026-12-09T18:01:26Z",
+        "updated_at": "2026-12-09T18:10:32.724435Z",
+        "featured": false,
+        "launches": [],
+        "events": [],
+        "sentiment_score": 0.04722222222222221,
+        "sentiment_label": "Neutral"
+    }
+]
