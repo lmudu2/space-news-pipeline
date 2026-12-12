@@ -1,0 +1,212 @@
+[
+    {
+        "id": 41414,
+        "title": "Rise of \u201cRise\u201d: NASA\u2019s Artemis II Mission\u2019s Beloved ZGI, Moon Mascot",
+        "authors": [
+            {
+                "name": "NASA",
+                "socials": null
+            }
+        ],
+        "url": "https://www.nasa.gov/general/rise-of-rise-nasas-artemis-ii-missions-beloved-zgi-moon-mascot/",
+        "image_url": "https://images-assets.nasa.gov/image/NHQ202605120023/NHQ202605120023~large.jpg",
+        "news_site": "NASA",
+        "summary": "NASA\u2019s historic Artemis II mission, which took place in April 2026, flew astronauts around the Moon for the first time since NASA\u2019s Apollo program ended more than fifty years ago. These crew members included NASA astronauts Reid Wiseman, Victor Glover, and Christina Koch and CSA (Canadian Space Agency) astronaut Jeremy Hansen. But the astronauts were [\u2026]",
+        "published_at": "2026-12-11T21:39:41Z",
+        "updated_at": "2026-12-11T21:40:11.816112Z",
+        "featured": false,
+        "launches": [],
+        "events": [],
+        "sentiment_score": 0.3625,
+        "sentiment_label": "Positive"
+    },
+    {
+        "id": 41413,
+        "title": "Voyager 1 stopped communicating, so NASA tried turning it off and on again",
+        "authors": [
+            {
+                "name": "Eric Berger",
+                "socials": null
+            }
+        ],
+        "url": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/",
+        "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2023/07/GettyImages-1157145069.jpg",
+        "news_site": "Arstechnica",
+        "summary": "Voyager 1 is now more than one light-day from Earth.",
+        "published_at": "2026-12-11T20:07:30Z",
+        "updated_at": "2026-12-11T20:20:12.344966Z",
+        "featured": false,
+        "launches": [],
+        "events": [],
+        "sentiment_score": 0.5,
+        "sentiment_label": "Positive"
+    },
+    {
+        "id": 41412,
+        "title": "Historical Wind Tunnel Gallery",
+        "authors": [
+            {
+                "name": "NASA",
+                "socials": null
+            }
+        ],
+        "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/",
+        "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/e-7-stoval-wind-tunnel-test.jpg",
+        "news_site": "NASA",
+        "summary": "BEGINNER\u2019S GUIDE TO AERONAUTICS As an additional feature for the\u00a0Beginner\u2019s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels. These are\u00a0historical\u00a0photographs of wind tunnels currently used by NASA. Historical Wind Tunnel Gallery Wind Tunnels Build by Students Wright Memorial Tunnel Gallery Kirkwood High School Wind Tunnel Under the direction of [\u2026]",
+        "published_at": "2026-12-11T19:22:28Z",
+        "updated_at": "2026-12-11T19:30:11.392610Z",
+        "featured": false,
+        "launches": [],
+        "events": [],
+        "sentiment_score": 0.032,
+        "sentiment_label": "Neutral"
+    },
+    {
+        "id": 41402,
+        "title": "Basic Object Motion",
+        "authors": [
+            {
+                "name": "NASA",
+                "socials": null
+            }
+        ],
+        "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/",
+        "image_url": "https://www.nasa.gov/wp-content/uploads/2026/01/bmotion.jpg",
+        "news_site": "NASA",
+        "summary": "BEGINNER\u2019S GUIDE TO AERONAUTICS Basic Object Motion Objects We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways. An object\u00a0translates, or changes\u00a0location, from one point to another. And an object\u00a0rotates, or changes its\u00a0attitude. In general, the motion of any object involves [\u2026]",
+        "published_at": "2026-12-11T17:05:34Z",
+        "updated_at": "2026-12-11T17:10:31.602523Z",
+        "featured": false,
+        "launches": [],
+        "events": [],
+        "sentiment_score": 0.04659090909090909,
+        "sentiment_label": "Neutral"
+    },
+    {
+        "id": 41403,
+        "title": "Motion of Free Falling Object",
+        "authors": [
+            {
+                "name": "NASA",
+                "socials": null
+            }
+        ],
+        "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/",
+        "image_url": "https://www.nasa.gov/wp-content/uploads/2025/06/bga-motion-of-free-falling.jpg",
+        "news_site": "NASA",
+        "summary": "BEGINNER\u2019S GUIDE TO AERONAUTICS Motion of Free Falling Object Free Falling An object that falls through a vacuum is subjected to only one external\u00a0force,\u00a0the gravitational force, expressed as the\u00a0weight\u00a0of the object. An object that is moving only because of the action of gravity is said to be\u00a0free falling\u00a0and its motion is described by Newton\u2019s\u00a0second law\u00a0of [\u2026]",
+        "published_at": "2026-12-11T17:04:57Z",
+        "updated_at": "2026-12-11T17:10:31.649785Z",
+        "featured": false,
+        "launches": [],
+        "events": [],
+        "sentiment_score": 0.1691666666666667,
+        "sentiment_label": "Positive"
+    },
+    {
+        "id": 41404,
+        "title": "Free Fall without Air Resistance",
+        "authors": [
+            {
+                "name": "NASA",
+                "socials": null
+            }
+        ],
+        "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/",
+        "image_url": "https://www.nasa.gov/wp-content/uploads/2025/06/bga-free-fall-without-air-resistance.jpg",
+        "news_site": "NASA",
+        "summary": "BEGINNER\u2019S GUIDE TO AERONAUTICS Free Fall without Air Resistance Weight Equation An object that\u00a0falls through a vacuum\u00a0is subjected to only one external\u00a0force, the gravitational force, expressed as the\u00a0weight\u00a0of the object. The\u00a0weight equation\u00a0defines the weight\u00a0W\u00a0to be equal to the mass of the object\u00a0m\u00a0times the gravitational acceleration\u00a0g: \\[\\LARGE W=m\\cdot g\\ \\] Free Falling the value of\u00a0g\u00a0is 9.8 [\u2026]",
+        "published_at": "2026-12-11T17:04:40Z",
+        "updated_at": "2026-12-11T17:10:31.683383Z",
+        "featured": false,
+        "launches": [],
+        "events": [],
+        "sentiment_score": 0.17023809523809527,
+        "sentiment_label": "Positive"
+    },
+    {
+        "id": 41405,
+        "title": "Falling Object with Air Resistance",
+        "authors": [
+            {
+                "name": "NASA",
+                "socials": null
+            }
+        ],
+        "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/",
+        "image_url": "https://www.nasa.gov/wp-content/uploads/2025/06/bga-falling-object-with-air-resistance.jpg",
+        "news_site": "NASA",
+        "summary": "BEGINNER\u2019S GUIDE TO AERONAUTICS Falling Object with Air Resistance Force An object that is falling through the\u00a0atmosphere\u00a0is subjected to two external\u00a0forces.\u00a0The first force is the gravitational force, expressed as the\u00a0weight\u00a0of the object, and the second force is the aerodynamic\u00a0drag\u00a0of the object. The\u00a0weight equation\u00a0defines the weight\u00a0W\u00a0to be equal to the mass\u00a0m\u00a0of the object times the gravitational [\u2026]",
+        "published_at": "2026-12-11T17:04:24Z",
+        "updated_at": "2026-12-11T17:10:31.727588Z",
+        "featured": false,
+        "launches": [],
+        "events": [],
+        "sentiment_score": 0.03,
+        "sentiment_label": "Neutral"
+    },
+    {
+        "id": 41406,
+        "title": "Aircraft Motion \u2013 Newton\u2019s first law",
+        "authors": [
+            {
+                "name": "NASA",
+                "socials": null
+            }
+        ],
+        "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/",
+        "image_url": "https://www.nasa.gov/wp-content/uploads/2025/07/bga-aircraft-motion-newton1st-law.jpg",
+        "news_site": "NASA",
+        "summary": "BEGINNER\u2019S GUIDE TO AERONAUTICS Aircraft Motion \u2013\u00a0Newton\u2019s First Law Newton\u2019s Laws of Motion Sir Isaac Newton first presented his three\u00a0laws of motion\u00a0in the \u201cPrincipia Mathematica Philosophiae Naturalis\u201d in 1686. His first law states that every object remains at rest or in uniform motion in a straight line unless compelled to change its state by the [\u2026]",
+        "published_at": "2026-12-11T17:03:30Z",
+        "updated_at": "2026-12-11T17:10:31.763999Z",
+        "featured": false,
+        "launches": [],
+        "events": [],
+        "sentiment_score": 0.24,
+        "sentiment_label": "Positive"
+    },
+    {
+        "id": 41407,
+        "title": "Aircraft Translations",
+        "authors": [
+            {
+                "name": "NASA",
+                "socials": null
+            }
+        ],
+        "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-translations/",
+        "image_url": "https://www.nasa.gov/wp-content/uploads/2025/07/bga-aircraft-translations.jpg",
+        "news_site": "NASA",
+        "summary": "BEGINNER\u2019S GUIDE TO AERONAUTICS Aircraft Translations Object We live in world that is defined by three spatial dimensions and one time dimension. Objects can move within this domain in two ways. An object can\u00a0translate, or change\u00a0location, from one point to another. And an object can\u00a0rotate, or change its\u00a0attitude. In general, the motion of an object [\u2026]",
+        "published_at": "2026-12-11T17:03:11Z",
+        "updated_at": "2026-12-11T17:10:31.792612Z",
+        "featured": false,
+        "launches": [],
+        "events": [],
+        "sentiment_score": 0.09318181818181819,
+        "sentiment_label": "Neutral"
+    },
+    {
+        "id": 41408,
+        "title": "Airplane Parts and Function",
+        "authors": [
+            {
+                "name": "NASA",
+                "socials": null
+            }
+        ],
+        "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-parts-and-function/",
+        "image_url": "https://www.nasa.gov/wp-content/uploads/2026/01/airplane-parts-call-ou-16x9-1.jpg",
+        "news_site": "NASA",
+        "summary": "BEGINNER\u2019S GUIDE TO AERONAUTICS Airplane Parts and Function This page shows the parts of an airplane and their functions. Airplanes are transportation devices which are designed to\u00a0move\u00a0people and cargo from one place to another. Airplanes come in many\u00a0different\u00a0shapes and sizes depending on the mission of the aircraft. The airplane shown on this slide is a [\u2026]",
+        "published_at": "2026-12-11T17:02:03Z",
+        "updated_at": "2026-12-11T17:10:31.829226Z",
+        "featured": false,
+        "launches": [],
+        "events": [],
+        "sentiment_score": 0.25,
+        "sentiment_label": "Positive"
+    }
+]
