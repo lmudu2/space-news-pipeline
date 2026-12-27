@@ -1,0 +1,44 @@
+[
+    {
+        "id": 41567,
+        "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
+        "authors": [
+            {
+                "name": "NASA",
+                "socials": null
+            }
+        ],
+        "url": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
+        "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Geminids26_Luo_2880.jpg",
+        "news_site": "NASA",
+        "summary": "APOD Science APOD APOD: 2026 December 27:\u2026 Today\u2019s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss \u00a0 APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated Geminid Meteors over [\u2026]",
+        "published_at": "2026-12-27T05:05:00Z",
+        "updated_at": "2026-12-27T05:50:08.124371Z",
+        "featured": false,
+        "launches": [],
+        "events": [],
+        "sentiment_score": 0.19999999999999998,
+        "sentiment_label": "Positive"
+    },
+    {
+        "id": 41566,
+        "title": "Live coverage: Falcon 9 to launch 27 Starlink satellites from the West Coast after delays",
+        "authors": [
+            {
+                "name": "Steven Young",
+                "socials": null
+            }
+        ],
+        "url": "https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/",
+        "image_url": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261223-Falcon-9-scrub.jpg",
+        "news_site": "Spaceflight Now",
+        "summary": "After an abort caused by an errant aircraft and a pause for the holidays, SpaceX hopes to launch a Falcon 9 rocket from Vandenberg Space Force Base Saturday to add another 27 satellites to the company\u2019s Starlink constellation. Liftof is scheduled for 12:07 p.m. PST (3:07 p.m. EST / 2007 UTC).\n\n ",
+        "published_at": "2026-12-26T16:07:23Z",
+        "updated_at": "2026-12-26T16:20:21.430505Z",
+        "featured": false,
+        "launches": [],
+        "events": [],
+        "sentiment_score": -0.33181818181818185,
+        "sentiment_label": "Negative"
+    }
+]
